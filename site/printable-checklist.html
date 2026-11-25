@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Printable Setup Checklist — Local AI on Any Computer</title>
+<link rel="stylesheet" href="assets/css/style.css">
+<link rel="stylesheet" media="print" href="assets/css/print.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrapper">
+    <h1 class="site-title">Local AI on Any Computer</h1>
+    <p class="site-tagline">A beginner-friendly guide to running AI offline — no account, no keys.</p>
+    <p class="site-credit">Produced by <strong>Asdale Dynamics, LLC</strong></p>
+  </div>
+  <nav class="nav">
+    <a href="index.html">Home</a>
+    <a href="install-ollama.html">Install Ollama</a>
+    <a href="picking-models.html">Picking a Model</a>
+    <a href="chatting-offline.html">Chatting Offline</a>
+    <a href="printable-checklist.html" class="active">Printable Checklist</a>
+    <a href="faq.html">FAQ</a>
+  </nav>
+</header>
+
+<main class="wrapper">
+  <article class="page">
+    <h1>Printable Setup Checklist</h1>
+    <p>Print this page and check off each step as you go. No account, no keys, everything offline.</p>
+
+    <h2>Local AI Setup Checklist</h2>
+
+    <h3>Before you begin</h3>
+    <ul class="checklist">
+      <li><input type="checkbox"> Computer is plugged in or fully charged</li>
+      <li><input type="checkbox"> At least 10 GB of free disk space</li>
+      <li><input type="checkbox"> Internet connection (needed for downloads only)</li>
+    </ul>
+
+    <h3>1. Install Ollama</h3>
+    <ul class="checklist">
+      <li><input type="checkbox"> Downloaded Ollama from https://ollama.com</li>
+      <li><input type="checkbox"> Ran the installer for Windows / Mac / Linux</li>
+      <li><input type="checkbox"> <code>ollama --version</code> shows a version number</li>
+      <li><input type="checkbox"> <code>ollama list</code> runs without an error</li>
+    </ul>
+
+    <h3>2. Download a model</h3>
+    <ul class="checklist">
+      <li><input type="checkbox"> Chose a model (recommended: <code>llama3.2:3b</code>)</li>
+      <li><input type="checkbox"> Ran <code>ollama pull llama3.2:3b</code></li>
+      <li><input type="checkbox"> Download finished</li>
+      <li><input type="checkbox"> <code>ollama list</code> shows the model</li>
+    </ul>
+
+    <h3>3. Chat offline</h3>
+    <ul class="checklist">
+      <li><input type="checkbox"> Ran <code>ollama run llama3.2:3b</code></li>
+      <li><input type="checkbox"> Sent a message and received a reply</li>
+      <li><input type="checkbox"> Turned off Wi-Fi / unplugged ethernet</li>
+      <li><input type="checkbox"> Sent another message and received a reply (confirms offline)</li>
+      <li><input type="checkbox"> Ended chat with <code>/bye</code> or <code>Ctrl + D</code></li>
+    </ul>
+
+    <h3>Done</h3>
+    <ul class="checklist">
+      <li><input type="checkbox"> Local AI is ready to use anytime, offline, with no account and no keys</li>
+    </ul>
+
+    <h2>Useful commands to keep handy</h2>
+    <table>
+      <thead>
+        <tr><th>Task</th><th>Command</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Check Ollama version</td><td><code>ollama --version</code></td></tr>
+        <tr><td>List installed models</td><td><code>ollama list</code></td></tr>
+        <tr><td>Download a model</td><td><code>ollama pull &lt;model-name&gt;</code></td></tr>
+        <tr><td>Start a chat</td><td><code>ollama run &lt;model-name&gt;</code></td></tr>
+        <tr><td>End a chat</td><td><code>/bye</code> or <code>Ctrl + D</code></td></tr>
+        <tr><td>Remove a model</td><td><code>ollama rm &lt;model-name&gt;</code></td></tr>
+      </tbody>
+    </table>
+
+    <hr>
+    <p class="credit">Produced by <strong>Asdale Dynamics, LLC</strong> — beginner-friendly AI education, books, and tools. &copy; 2026 Asdale Dynamics, LLC.</p>
+  </article>
+</main>
+
+</body>
+</html>

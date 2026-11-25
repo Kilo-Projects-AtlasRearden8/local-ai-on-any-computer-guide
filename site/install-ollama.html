@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Install Ollama — Local AI on Any Computer</title>
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrapper">
+    <h1 class="site-title">Local AI on Any Computer</h1>
+    <p class="site-tagline">A beginner-friendly guide to running AI offline — no account, no keys.</p>
+    <p class="site-credit">Produced by <strong>Asdale Dynamics, LLC</strong></p>
+  </div>
+  <nav class="nav">
+    <a href="index.html">Home</a>
+    <a href="install-ollama.html" class="active">Install Ollama</a>
+    <a href="picking-models.html">Picking a Model</a>
+    <a href="chatting-offline.html">Chatting Offline</a>
+    <a href="printable-checklist.html">Printable Checklist</a>
+    <a href="faq.html">FAQ</a>
+  </nav>
+</header>
+
+<main class="wrapper">
+  <article class="page">
+    <h1>Install Ollama</h1>
+    <p>Ollama is the free, open-source app that downloads and runs AI models on your computer. It handles the technical parts so you can just chat.</p>
+    <p>This page walks you through installing Ollama on Windows, Mac, and Linux, then verifying it works.</p>
+
+    <h2>Step 1: Download Ollama</h2>
+    <ol>
+      <li>Go to <a href="https://ollama.com" target="_blank" rel="noopener">https://ollama.com</a></li>
+      <li>Click the download button for your computer:
+        <ul>
+          <li><strong>Windows</strong> — choose the Windows installer</li>
+          <li><strong>Mac</strong> — choose the Mac installer (Apple Silicon or Intel)</li>
+          <li><strong>Linux</strong> — choose the Linux install option</li>
+        </ul>
+      </li>
+      <li>Save the installer somewhere easy to find, like your Downloads folder.</li>
+    </ol>
+    <p class="note">You do not need to create an account to download Ollama.</p>
+
+    <h2>Step 2: Install Ollama</h2>
+
+    <h3>Windows</h3>
+    <ol>
+      <li>Open the installer you downloaded (usually <code>OllamaSetup.exe</code>).</li>
+      <li>Follow the prompts. Accept the default settings unless you have a reason to change them.</li>
+      <li>When it finishes, Ollama runs in the background. You will see a small Ollama icon in your system tray (near the clock).</li>
+      <li>Open a Command Prompt or PowerShell window and type:</li>
+    </ol>
+    <pre><code>ollama --version</code></pre>
+    <p>You should see a version number like <code>0.5.x</code> or similar. If you see that, Ollama is installed.</p>
+
+    <h3>Mac</h3>
+    <ol>
+      <li>Open the installer you downloaded (usually <code>Ollama-darwin.zip</code>), then drag Ollama into your Applications folder.</li>
+      <li>Open Ollama from your Applications folder.</li>
+      <li>Ollama runs in the menu bar (near the clock).</li>
+      <li>Open Terminal and type:</li>
+    </ol>
+    <pre><code>ollama --version</code></pre>
+    <p>You should see a version number. If you see that, Ollama is installed.</p>
+
+    <h3>Linux</h3>
+    <ol>
+      <li>Open a terminal.</li>
+      <li>Run the official install script:</li>
+    </ol>
+    <pre><code>curl -fsSL https://ollama.com/install.sh | sh</code></pre>
+    <p>This downloads and installs Ollama for you. You do not need an account.</p>
+    <ol start="3">
+      <li>When it finishes, type:</li>
+    </ol>
+    <pre><code>ollama --version</code></pre>
+    <p>You should see a version number. If you see that, Ollama is installed.</p>
+    <p class="note">If the command is not found, close your terminal and open a new one, then try again.</p>
+
+    <h2>Step 3: Verify Ollama is running</h2>
+    <p>In your terminal or command prompt, run:</p>
+    <pre><code>ollama list</code></pre>
+    <p>You should see a short list (possibly empty) of models. No error means Ollama is working.</p>
+    <p class="note">If you get an error like <code>"ollama" is not recognized</code>, make sure you finished the install and restarted your terminal.</p>
+
+    <h2>Troubleshooting</h2>
+    <table>
+      <thead>
+        <tr><th>Problem</th><th>What to try</th></tr>
+      </thead>
+      <tbody>
+        <tr><td><code>ollama</code> command not found</td><td>Restart your terminal. On Windows, restart your computer after install.</td></tr>
+        <tr><td>Installer will not open</td><td>Make sure you downloaded the right version for your computer (Windows vs. Mac vs. Linux).</td></tr>
+        <tr><td>Ollama icon does not appear</td><td>Search your Start menu or Applications folder for "Ollama" and open it manually.</td></tr>
+        <tr><td>Nothing happens after <code>ollama --version</code></td><td>Wait a moment, then try again. Ollama may still be starting in the background.</td></tr>
+      </tbody>
+    </table>
+
+    <p class="next-step"><a href="picking-models.html" class="button">Next: Picking a Model &raquo;</a></p>
+
+    <hr>
+    <p class="credit">Produced by <strong>Asdale Dynamics, LLC</strong> — beginner-friendly AI education, books, and tools. &copy; 2026 Asdale Dynamics, LLC.</p>
+  </article>
+</main>
+
+</body>
+</html>

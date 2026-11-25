@@ -1,0 +1,140 @@
+/* Print styles for the printable checklist
+   Produced by Asdale Dynamics, LLC */
+
+@page {
+  size: Letter;
+  margin: 0.75in 0.8in;
+}
+
+body {
+  color: #000;
+  background: #fff;
+  font-size: 12pt;
+  line-height: 1.5;
+}
+
+.site-header,
+.nav,
+.button,
+.next-step {
+  display: none !important;
+}
+
+.page {
+  max-width: none;
+  margin: 0;
+}
+
+.page h1 {
+  font-size: 20pt;
+  margin-bottom: 6px;
+}
+.page h2 {
+  font-size: 14pt;
+  margin-top: 18px;
+  margin-bottom: 6px;
+  page-break-after: avoid;
+}
+.page h3 {
+  font-size: 12pt;
+  margin-top: 14px;
+  margin-bottom: 4px;
+  page-break-after: avoid;
+}
+.page p {
+  margin: 0 0 10px;
+  font-size: 11pt;
+}
+.page ul, .page ol {
+  margin: 6px 0 12px;
+  padding-left: 22px;
+}
+.page li {
+  margin-bottom: 5px;
+  font-size: 11pt;
+}
+
+.page code {
+  background: #f5f5f5;
+  padding: 1px 4px;
+  border: 1px solid #ccc;
+  border-radius: 3px;
+  font-size: 0.9em;
+  color: #000;
+}
+.page pre {
+  background: #f5f5f5;
+  border: 1px solid #ccc;
+  padding: 10px 12px;
+  font-size: 10pt;
+  white-space: pre-wrap;
+  word-wrap: break-word;
+  page-break-inside: avoid;
+}
+
+.page table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 10px 0 14px;
+  font-size: 10pt;
+  page-break-inside: auto;
+}
+.page th, .page td {
+  border: 1px solid #666;
+  padding: 5px 7px;
+  text-align: left;
+}
+.page th {
+  background: #e8e8e8;
+  font-weight: bold;
+}
+
+.page tr {
+  page-break-inside: avoid;
+}
+
+.note {
+  background: #eef2ff;
+  border-left: 4px solid #2563eb;
+  padding: 8px 12px;
+  margin: 10px 0 14px;
+  font-size: 11pt;
+  color: #1e3a8a;
+}
+
+.checklist {
+  list-style: none;
+  padding-left: 0;
+}
+.checklist li {
+  margin-bottom: 9px;
+  padding-left: 30px;
+  position: relative;
+  font-size: 11pt;
+}
+.checklist input[type="checkbox"] {
+  position: absolute;
+  left: 0;
+  top: 2px;
+  width: 18px;
+  height: 18px;
+  accent-color: #2563eb;
+}
+
+.credit {
+  font-size: 10pt;
+  color: #333;
+  margin-top: 24px;
+  border-top: 1px solid #666;
+  padding-top: 8px;
+}
+
+hr {
+  border: none;
+  border-top: 1px solid #666;
+  margin: 22px 0;
+}
+
+@media print {
+  .no-print, .nav, .site-header, .button, .next-step { display: none !important; }
+}

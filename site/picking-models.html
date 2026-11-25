@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Picking a Model — Local AI on Any Computer</title>
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrapper">
+    <h1 class="site-title">Local AI on Any Computer</h1>
+    <p class="site-tagline">A beginner-friendly guide to running AI offline — no account, no keys.</p>
+    <p class="site-credit">Produced by <strong>Asdale Dynamics, LLC</strong></p>
+  </div>
+  <nav class="nav">
+    <a href="index.html">Home</a>
+    <a href="install-ollama.html">Install Ollama</a>
+    <a href="picking-models.html" class="active">Picking a Model</a>
+    <a href="chatting-offline.html">Chatting Offline</a>
+    <a href="printable-checklist.html">Printable Checklist</a>
+    <a href="faq.html">FAQ</a>
+  </nav>
+</header>
+
+<main class="wrapper">
+  <article class="page">
+    <h1>Picking a Model</h1>
+    <p>An AI model is the "brain" Ollama runs. Ollama itself is just the runner — you download models separately.</p>
+    <p>This page helps you pick a model that fits your computer, download it, and understand what the names mean.</p>
+
+    <h2>Step 1: Understand model sizes</h2>
+    <p>Models come in different sizes. Bigger models are smarter but need more memory (RAM) and disk space. Smaller models run faster on older computers.</p>
+    <table>
+      <thead>
+        <tr><th>Model size</th><th>Rough RAM needed</th><th>Good for</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Small (~1–3 billion parameters)</td><td>4–8 GB</td><td>Laptops, older computers, quick questions</td></tr>
+        <tr><td>Medium (~7–8 billion parameters)</td><td>8–16 GB</td><td>Most everyday chats, writing help</td></tr>
+        <tr><td>Large (~14–35 billion parameters)</td><td>16–32 GB</td><td>Harder reasoning, coding help</td></tr>
+        <tr><td>Very large (70 billion+)</td><td>32–80+ GB</td><td>Powerful desktops only</td></tr>
+      </tbody>
+    </table>
+    <p class="note">"Parameters" are just a measure of model size. You do not need to memorize the number — use the RAM column as your guide.</p>
+
+    <h3>How to check your RAM</h3>
+    <ul>
+      <li><strong>Windows:</strong> Press <code>Ctrl + Shift + Esc</code>, open Task Manager, go to the Performance tab, and look at Memory.</li>
+      <li><strong>Mac:</strong> Click the Apple menu &rarr; About This Mac (or System Settings &rarr; General &rarr; About) and look for Memory.</li>
+      <li><strong>Linux:</strong> Open a terminal and run <code>free -h</code>.</li>
+    </ul>
+
+    <h2>Step 2: Pick a beginner model</h2>
+    <p>Here are good starter models available on Ollama:</p>
+    <table>
+      <thead>
+        <tr><th>Model</th><th>What it is</th><th>Best for</th></tr>
+      </thead>
+      <tbody>
+        <tr><td><code>llama3.2:3b</code></td><td>Small, fast general model</td><td>Everyday chat, writing, summaries</td></tr>
+        <tr><td><code>llama3.2:1b</code></td><td>Tiny, very fast</td><td>Older computers, quick tests</td></tr>
+        <tr><td><code>llama3.1:8b</code></td><td>Strong general model</td><td>If you have 16 GB RAM or more</td></tr>
+        <tr><td><code>phi3.5</code></td><td>Small, capable model by Microsoft</td><td>Writing and reasoning on modest hardware</td></tr>
+        <tr><td><code>qwen2.5:7b</code></td><td>Strong multilingual model</td><td>Everyday use, non-English languages</td></tr>
+      </tbody>
+    </table>
+    <p class="note"><strong>Recommendation:</strong> Start with <code>llama3.2:3b</code>. It is small enough for most computers and good enough for everyday chatting. You can always download a bigger one later.</p>
+
+    <h2>Step 3: Download the model</h2>
+    <p>Open your terminal or command prompt and run:</p>
+    <pre><code>ollama pull llama3.2:3b</code></pre>
+    <p>You will see a download progress bar. The file is a few gigabytes, so this may take several minutes depending on your internet speed.</p>
+    <p class="note">You only need the internet for this download. Afterward, everything works offline.</p>
+    <p>To see your downloaded models:</p>
+    <pre><code>ollama list</code></pre>
+    <p>You should see <code>llama3.2:3b</code> in the list.</p>
+
+    <h2>Step 4: Download more models (optional)</h2>
+    <p>You can have many models installed and switch between them:</p>
+    <pre><code>ollama pull phi3.5
+ollama pull llama3.1:8b</code></pre>
+    <p class="note">Each model takes several gigabytes of disk space, so only download what you have room for. Check your free disk space before downloading large models.</p>
+
+    <h2>Step 5: Remove a model you no longer need</h2>
+    <pre><code>ollama rm llama3.2:1b</code></pre>
+    <p>This frees up disk space.</p>
+
+    <p class="next-step"><a href="chatting-offline.html" class="button">Next: Chatting Offline &raquo;</a></p>
+
+    <hr>
+    <p class="credit">Produced by <strong>Asdale Dynamics, LLC</strong> — beginner-friendly AI education, books, and tools. &copy; 2026 Asdale Dynamics, LLC.</p>
+  </article>
+</main>
+
+</body>
+</html>

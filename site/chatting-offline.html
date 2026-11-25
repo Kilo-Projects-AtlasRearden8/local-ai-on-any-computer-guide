@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chatting Offline — Local AI on Any Computer</title>
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrapper">
+    <h1 class="site-title">Local AI on Any Computer</h1>
+    <p class="site-tagline">A beginner-friendly guide to running AI offline — no account, no keys.</p>
+    <p class="site-credit">Produced by <strong>Asdale Dynamics, LLC</strong></p>
+  </div>
+  <nav class="nav">
+    <a href="index.html">Home</a>
+    <a href="install-ollama.html">Install Ollama</a>
+    <a href="picking-models.html">Picking a Model</a>
+    <a href="chatting-offline.html" class="active">Chatting Offline</a>
+    <a href="printable-checklist.html">Printable Checklist</a>
+    <a href="faq.html">FAQ</a>
+  </nav>
+</header>
+
+<main class="wrapper">
+  <article class="page">
+    <h1>Chatting Offline</h1>
+    <p>This page shows you how to start a conversation with your local AI model. No account, no API keys, no internet needed after the model is downloaded.</p>
+
+    <h2>Step 1: Start a chat</h2>
+    <p>Open your terminal or command prompt and run:</p>
+    <pre><code>ollama run llama3.2:3b</code></pre>
+    <p>Replace <code>llama3.2:3b</code> with whatever model you downloaded.</p>
+    <p>Ollama will load the model and show a prompt like <code>&gt;&gt;&gt;</code>. You are now chatting.</p>
+
+    <h2>Step 2: Type your first message</h2>
+    <p>Type something like:</p>
+    <pre><code>Hello! Can you help me write a short thank-you note?</code></pre>
+    <p>Press Enter. The model will reply right there in your terminal. Everything happens on your computer — nothing is sent over the internet.</p>
+    <p>Keep typing to continue the conversation. The model remembers what you said earlier in the same chat.</p>
+
+    <h2>Step 3: End the chat</h2>
+    <p>When you are done, type:</p>
+    <pre><code>/bye</code></pre>
+    <p>Or press <code>Ctrl + D</code>. This exits the chat and returns you to your normal command prompt.</p>
+
+    <h2>Useful chat commands</h2>
+    <table>
+      <thead>
+        <tr><th>Command</th><th>What it does</th></tr>
+      </thead>
+      <tbody>
+        <tr><td><code>/bye</code></td><td>Exit the chat</td></tr>
+        <tr><td><code>/set</code></td><td>Show or change chat settings</td></tr>
+        <tr><td><code>/show</code></td><td>Show information about the current model</td></tr>
+        <tr><td><code>/help</code></td><td>Show available commands</td></tr>
+        <tr><td><code>Ctrl + C</code></td><td>Stop a response that is mid-stream</td></tr>
+      </tbody>
+    </table>
+
+    <h2>Chat in a new window</h2>
+    <p>Each time you run <code>ollama run</code>, you start a fresh chat. The model does not remember past conversations once you exit — it only remembers messages within the current session. If you want a clean slate, just start a new <code>ollama run</code>.</p>
+
+    <h2>Tips for better results</h2>
+    <ul>
+      <li><strong>Be specific.</strong> Instead of "write something," try "write a 3-sentence thank-you note for a birthday gift."</li>
+      <li><strong>Ask it to roleplay.</strong> "Explain this like I'm ten years old" works well.</li>
+      <li><strong>Ask it to revise.</strong> "Make that shorter" or "make it more polite."</li>
+      <li><strong>It can make mistakes.</strong> Local models are helpful but not perfect. Double-check important facts.</li>
+    </ul>
+
+    <h2>Privacy reminder</h2>
+    <p class="note">Because this runs locally, your conversations stay on your computer. No account is created, no keys are required, and nothing is uploaded to a company.</p>
+
+    <p class="next-step"><a href="printable-checklist.html" class="button">Next: Printable Setup Checklist &raquo;</a></p>
+
+    <hr>
+    <p class="credit">Produced by <strong>Asdale Dynamics, LLC</strong> — beginner-friendly AI education, books, and tools. &copy; 2026 Asdale Dynamics, LLC.</p>
+  </article>
+</main>
+
+</body>
+</html>
